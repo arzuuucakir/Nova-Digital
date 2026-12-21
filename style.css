@@ -23,7 +23,11 @@ header {
     justify-content: space-between;
     align-items: center;
     padding: 25px 8%;
-    border-bottom: 1px solid #eeeeee;
+    border-bottom: 1px solid #eee;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: white;
 }
 
 header h1 {
@@ -381,6 +385,17 @@ box-shadow: 0 5px 15px rgba(197, 162, 83, 0.3);
         padding: 80px 20px;
     }
 
+}
+
+.reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.8s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
 }
 
 
