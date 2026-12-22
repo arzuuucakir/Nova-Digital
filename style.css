@@ -367,6 +367,7 @@ box-shadow: 0 5px 15px rgba(197, 162, 83, 0.3);
 @media (max-width: 768px) {
 
     header {
+        position: sticky;
         flex-direction: column;
         gap: 20px;
     }
@@ -398,6 +399,15 @@ box-shadow: 0 5px 15px rgba(197, 162, 83, 0.3);
     transform: translateY(0);
 }
 
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 28px;
+    color: #c5a253;
+    cursor: pointer;
+}
+
 
 /* Responsive Design */
 @media (max-width: 768px) {
@@ -420,6 +430,51 @@ box-shadow: 0 5px 15px rgba(197, 162, 83, 0.3);
     .hero {
         padding: 80px 20px;
     }
+
+    .menu-toggle {
+    display: block;
+}
+nav {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: white;
+    padding: 25px;
+    gap: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+nav.active {
+    display: flex;
+}
+
+nav {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: white;
+    padding: 25px;
+    gap: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: all 0.3s ease;
+}
+
+nav.active {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
 
 }
 

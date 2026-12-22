@@ -1,4 +1,7 @@
 const contactForm = document.getElementById("contact-form");
+const menuToggle = document.getElementById("menu-toggle");
+const nav = document.querySelector("nav");
+const navLinks = document.querySelectorAll("nav a");
 
 contactForm.addEventListener("submit", function(event){
     event.preventDefault();
@@ -18,4 +21,14 @@ const observer = new IntersectionObserver((entries) => {
 
 revealElements.forEach((element) => {
     observer.observe(element);
+});
+
+menuToggle.addEventListener("click", function() {
+    nav.classList.toggle("active");
+});
+
+navLinks.forEach(function(link) {
+    link.addEventListener("click", function() {
+        nav.classList.remove("active");
+    });
 });
