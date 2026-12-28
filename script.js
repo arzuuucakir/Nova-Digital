@@ -2,6 +2,7 @@ const contactForm = document.getElementById("contact-form");
 const menuToggle = document.getElementById("menu-toggle");
 const nav = document.querySelector("nav");
 const navLinks = document.querySelectorAll("nav a");
+const darkModeToggle = document.getElementById("dark-mode-toggle");
 
 contactForm.addEventListener("submit", function(event){
     event.preventDefault();
@@ -32,3 +33,28 @@ navLinks.forEach(function(link) {
         nav.classList.remove("active");
     });
 });
+
+
+
+const savedTheme = localStorage.getItem("theme");
+if (savedTheme === "dark") {
+    document.body.classList.add("dark-mode");
+}
+
+
+darkModeToggle.addEventListener("click", function()
+{
+document.body.classList.toggle("dark-mode")
+
+if (document.body.classList.contains("dark-mode")){
+    localStorage.setItem("theme", "dark")
+}
+else{
+    localStorage.setItem("theme", "light")
+}
+
+
+
+
+
+})

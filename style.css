@@ -16,6 +16,39 @@ body {
     color: #222222;
 }
 
+body.dark-mode {
+    background-color: #222222;
+    color: white;
+}
+
+body.dark-mode header,
+body.dark-mode .about,
+body.dark-mode .portfolio {
+    background-color: #222222;
+}
+
+body.dark-mode .services,
+body.dark-mode .contact {
+    background-color: #2b2b2b;
+}
+
+body.dark-mode .service-card,
+body.dark-mode .about-content {
+    background-color: #333333;
+    border-color: #444444;
+}
+
+body.dark-mode .service-card h3,
+body.dark-mode .portfolio-card h3,
+body.dark-mode .about-content h3 {
+    color: #c5a253;
+}
+
+body.dark-mode p,
+body.dark-mode nav a {
+    color: #dddddd;
+}
+
 /* Header */
 header {
     display: flex;
