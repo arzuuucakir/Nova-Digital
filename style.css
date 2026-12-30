@@ -49,6 +49,7 @@ body.dark-mode nav a {
     color: #dddddd;
 }
 
+
 /* Header */
 header {
     display: flex;
@@ -402,8 +403,15 @@ nav a.active {
     display: none;
 }
 
-
-
+#scroll-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 0%;
+    height: 4px;
+    background-color: #c5a253;
+    z-index: 2000;
+}
 
 
 /* Responsive Design */

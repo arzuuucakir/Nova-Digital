@@ -70,3 +70,14 @@ darkModeToggle.addEventListener("click", function () {
 
 })
 
+const scrollProgress = document.getElementById("scroll-progress");
+
+window.addEventListener("scroll", function() {
+    const scrollTop = window.scrollY;
+    const documentHeight = document.documentElement.scrollHeight - window.innerHeight;
+
+    const scrollPercentage = (scrollTop / documentHeight) * 100;
+
+    scrollProgress.style.width = scrollPercentage + "%";
+})
+
