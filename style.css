@@ -103,6 +103,10 @@ nav a:hover {
     color: #000000;
 }
 
+nav a.active {
+    color: #c5a253;
+}
+
 
 /* Hero Section */
 .hero {

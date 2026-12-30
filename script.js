@@ -4,7 +4,8 @@ const nav = document.querySelector("nav");
 const navLinks = document.querySelectorAll("nav a");
 const darkModeToggle = document.getElementById("dark-mode-toggle");
 
-contactForm.addEventListener("submit", function(event){
+
+contactForm.addEventListener("submit", function (event) {
     event.preventDefault();
     alert("Thank you! Your message has been recevied.")
     contactForm.reset();
@@ -24,21 +25,28 @@ revealElements.forEach((element) => {
     observer.observe(element);
 });
 
-menuToggle.addEventListener("click", function() {
+menuToggle.addEventListener("click", function () {
     nav.classList.toggle("active");
 
-    if(nav.classList.contains("active")){
+    if (nav.classList.contains("active")) {
         menuToggle.textContent = "X";
     } else {
         menuToggle.textContent = "☰"
     }
 });
 
-navLinks.forEach(function(link) {
-    link.addEventListener("click", function() {
-        nav.classList.remove("active");
+navLinks.forEach(function (link) {
+    link.addEventListener("click", function () {
 
-        menuToggle.textContent="☰"
+        nav.classList.remove("active");
+        menuToggle.textContent = "☰";
+
+        navLinks.forEach(function (item) {
+            item.classList.remove("active");
+        });
+
+        link.classList.add("active");
+
     });
 });
 
@@ -50,16 +58,15 @@ if (savedTheme === "dark") {
 }
 
 
-darkModeToggle.addEventListener("click", function()
-{
-document.body.classList.toggle("dark-mode")
+darkModeToggle.addEventListener("click", function () {
+    document.body.classList.toggle("dark-mode")
 
-if (document.body.classList.contains("dark-mode")){
-    localStorage.setItem("theme", "dark")
-}
-else{
-    localStorage.setItem("theme", "light")
-}
+    if (document.body.classList.contains("dark-mode")) {
+        localStorage.setItem("theme", "dark")
+    }
+    else {
+        localStorage.setItem("theme", "light")
+    }
 
 })
 
