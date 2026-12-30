@@ -26,11 +26,19 @@ revealElements.forEach((element) => {
 
 menuToggle.addEventListener("click", function() {
     nav.classList.toggle("active");
+
+    if(nav.classList.contains("active")){
+        menuToggle.textContent = "X";
+    } else {
+        menuToggle.textContent = "☰"
+    }
 });
 
 navLinks.forEach(function(link) {
     link.addEventListener("click", function() {
         nav.classList.remove("active");
+
+        menuToggle.textContent="☰"
     });
 });
 
@@ -53,8 +61,5 @@ else{
     localStorage.setItem("theme", "light")
 }
 
-
-
-
-
 })
+
