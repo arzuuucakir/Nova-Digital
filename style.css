@@ -413,6 +413,21 @@ nav a.active {
     z-index: 2000;
 }
 
+#back-to-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 45px;
+    height: 45px;
+    background-color: #c5a253;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    display: none;
+    font-size: 22px;
+    z-index: 1000;
+}
 
 /* Responsive Design */
 @media (max-width: 768px) {
